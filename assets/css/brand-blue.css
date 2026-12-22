@@ -1,0 +1,124 @@
+/* Identitas visual Pinjemin berdasarkan logo resmi yang disediakan.
+   Dipisahkan dari styles.css supaya tema mudah diubah tanpa mengganggu layout. */
+:root {
+  --navy:#0a1c43;
+  --navy2:#0e2c65;
+  --mint:#5ebcff;
+  --mint-dark:#1751a3;
+  --forest:#1265e2;
+  --bg:#f5f8fe;
+  --ink:#172b4c;
+  --muted:#8090a7;
+  --muted2:#59718f;
+  --line:#e4ebf5;
+  --blue:#1265e2;
+  --shadow:0 8px 27px rgba(25,70,137,.035);
+}
+body{background:var(--bg);color:var(--ink);font-family:'Plus Jakarta Sans','DM Sans',Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline-color:#65b8ff}
+input:focus,select:focus,textarea:focus{border-color:#589af1;box-shadow:0 0 0 3px rgba(50,130,238,.12)}
+.sidebar{background:linear-gradient(180deg,#081b43 0%,#0b2759 100%);color:#c4d5f2}
+.brand{height:104px;gap:12px;padding:0 20px;border-bottom:1px solid rgba(255,255,255,.065)}
+.brand-symbol{height:48px;width:48px;flex:0 0 48px;border-radius:14px;overflow:hidden;box-shadow:0 6px 22px rgba(6,14,39,.23)}
+.brand-symbol img{width:100%;height:100%;display:block;object-fit:cover}
+.brand-copy strong{font-size:24px;color:#fff;letter-spacing:-1.2px}
+.brand-dot{color:#64c5ff}
+.brand-copy small{font-size:8px;letter-spacing:1px;line-height:1.45;color:#8db6eb;margin-top:6px}
+.sidebar-label{color:#6b91cd;padding-top:33px}
+.nav-link{color:#b8ccec;position:relative}
+.nav-link:hover{background:rgba(50,109,197,.26);color:#fff}
+.nav-link.active{color:#fff;background:linear-gradient(100deg,#0d62dd,#1656b9);box-shadow:0 8px 20px rgba(0,57,150,.23)}
+.nav-link.active:before{background:#82d6ff;left:0}
+.nav-count{background:#1b3f79;color:#d1eaff}
+.nav-link.active .nav-count{background:rgba(255,255,255,.19);color:#fff}
+.sidebar-bottom{padding:12px 18px 23px}
+.sidebar-footnote{color:#809dca;padding-top:0}
+.page-content{padding-top:38px}
+.page-heading h1{color:#172b4e}
+.page-heading p{color:#8292a7}
+.eyebrow{color:#3a78d3}
+.btn-primary{background:#125fd6;color:#fff;box-shadow:0 5px 16px rgba(18,95,214,.12)}
+.btn-primary:hover{background:#0e52bd}
+.btn-light{color:#46617f;border-color:#dce6f3}
+.btn-light:hover{background:#f4f8ff}
+.btn-soft{background:#e8f2ff;color:#1762bb}
+.btn-outline-edit{background:#edf5ff;color:#1763c6;border:1px solid #cbdffa;gap:6px}
+.btn-outline-edit:hover{background:#dfeeff;color:#0b51b1}
+.btn-outline-edit .icon{height:12px;width:12px}
+.icon-btn{border-color:#e0eaf5;color:#56799f}
+.icon-btn:hover{background:#e9f3ff;color:#125fd6}
+.hero-panel{min-height:183px;background:linear-gradient(110deg,#0b378c,#1268e5 71%,#237ff5);box-shadow:0 14px 28px rgba(27,100,203,.10);border-radius:18px}
+.hero-panel::before{right:5%;bottom:-175px;border-color:#ffffff31;box-shadow:0 0 0 45px #ffffff09,0 0 0 105px #ffffff0b}
+.hero-panel::after{background:#5dbfff22}
+.hero-copy .eyebrow{color:#b9dcff}
+.hero-copy p{color:#d3e8ff}
+.hero-brand-emblem{position:relative;z-index:1;flex:0 0 96px;width:96px;height:96px;transform:rotate(-5deg);border-radius:25px;overflow:hidden;box-shadow:0 16px 35px rgba(0,28,109,.21);border:3px solid rgba(255,255,255,.34)}
+.hero-brand-emblem img{width:100%;height:100%;object-fit:cover;display:block}
+.stat-card,.panel,.asset-card,.mini-kpi{border-color:#e5edf7;box-shadow:var(--shadow)}
+.stat-icon.green{background:#e7f4ff;color:#146dd5}
+.stat-icon.blue{background:#e8f1ff;color:#337bd7}
+.stat-icon.orange{background:#fff2e4;color:#d3973f}
+.stat-icon.purple{background:#eff0ff;color:#6969ce}
+.stat-delta{color:#2e76c8;background:#edf5ff}
+.stat-card .stat-title{color:#7a8da5}
+.stat-value{color:#142f58}
+.panel-header h3{color:#1b365c}
+.panel-link{color:#166bd6}
+.chart-line{stroke:#e8eef7}
+.chart-label.bold{fill:#59779a}
+.chart-bar{fill:#b9d8fa}
+.chart-bar.active{fill:#166dde}
+.chart-bar:hover{fill:#4190ee}
+.cell-title{color:#243f63}
+.cell-subtitle{color:#94a4b8}
+.user-avatar{background:#e9f2ff;color:#1862bd}
+.asset-thumb{background:#eaf4ff;color:#2174cb}
+.status.returned,.status.active,.status.available{background:#e3f6f6;color:#158c9b}
+.status.approved{background:#e8f1ff;color:#3674c9}
+.status.borrowed{background:#e8efff;color:#1c56ba}
+.status.pending{background:#fff4e4;color:#b87725}
+.status.overdue{background:#ffeceb;color:#c9544b}
+.field-control{border-color:#e0e9f4;color:#334e71}
+.field-control:read-only{background:#f6f9fe;color:#657d9e}
+.page-banner{background:#edf5ff;border-color:#d6e8ff;color:#3169a8}
+.hint-box{background:#f6f9ff;border-color:#e0eafa;color:#526e91}
+.file-upload{background:#f6faff;border-color:#a9cef8}
+.file-upload .icon{color:#3b82da}
+.file-upload strong{color:#2763a9}
+.file-upload small{color:#7f98b5}
+.file-upload input{color:#5b81b0}
+.file-upload input::file-selector-button{background:#dfedff;color:#1b64bd}
+.form-label{color:#3f5d7f}
+.form-hint{color:#7992b3}
+.modal-backdrop{background:rgba(11,31,68,.58)}
+.modal-header{border-color:#e8eef7}
+.modal-header h2{color:#183456}
+.evidence-preview{background:#f1f7ff;border-color:#e2ecf9}
+.detail-section{border-color:#e8edf6}
+.detail-field strong{color:#2c476b}
+.toast{color:#2664a6;border-color:#d1e6ff}
+.toast.error{color:#b75550;border-color:#f0d1cb}
+.asset-photo{background:linear-gradient(145deg,#f0f7ff,#deebfc);color:#6593cf}
+.asset-card .asset-stock strong{color:#1d5fbd}
+.progress-fill{background:#3181e9}
+.seg-tabs{background:#eaf1fa}
+.seg-tabs button.selected{color:#1f63b7}
+.mobile-menu-fab{display:none;align-items:center;gap:9px;position:fixed;left:15px;top:14px;z-index:24;border:1px solid #d8e5fa;background:#fff;border-radius:10px;box-shadow:0 6px 20px rgba(11,42,98,.12);padding:10px 13px;min-height:42px;color:#125fc8;font-size:12px;font-weight:800}
+.mobile-menu-fab .icon{width:19px;height:19px}
+@media(max-width:1080px){.brand{padding:0 15px}.brand-copy strong{font-size:23px}.brand-copy small{font-size:7px}}
+@media(max-width:780px){
+  .mobile-menu-fab{display:flex}
+  .page-content{padding-top:78px}
+  .sidebar{box-shadow:10px 0 30px rgba(9,38,87,.15)}
+  .hero-panel{min-height:170px}
+  .hero-brand-emblem{width:75px;height:75px;flex-basis:75px;border-radius:20px}
+}
+@media(max-width:560px){
+  .page-content{padding-top:73px}
+  .hero-panel{display:flex;align-items:center}
+  .hero-brand-emblem{flex:0 0 52px;width:52px;height:52px;border-width:2px;border-radius:14px}
+  .hero-copy h2{font-size:19px}
+  .hero-copy p{font-size:10px}
+  .brand{height:94px}
+}
+@media print{.mobile-menu-fab,.hero-brand-emblem{display:none!important}}
